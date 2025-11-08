@@ -1,0 +1,19 @@
+# Build artifacts
+cmd/server/server
+cmd/client/client
+*.exe
+*.dll
+*.so
+
+# Go build cache / test output
+.gocache/
+*.test
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
